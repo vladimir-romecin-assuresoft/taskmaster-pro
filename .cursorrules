@@ -1,0 +1,9 @@
+Generate rules for this project:
+- Use Clean Architecture (routers, services, repositories, models)
+- Use FastAPI best practices
+- Use type hints everywhere
+- Include docstrings for all functions
+- Use dependency injection where possible
+- Keep code modular and scalable
+- Include proper error handling and validation
+- Follow REST API standards
